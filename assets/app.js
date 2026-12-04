@@ -163,7 +163,7 @@ const Layout=(()=>{
     </div>
     <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs" style="border-top:1px solid var(--bd);color:var(--mu)">
       <p>© 2026 AfroPulse. Tous droits réservés.</p>
-      <p>Développé par <a href="https://lmoportfolio.vercel.app" target="_blank" rel="noopener noreferrer" class="font-semibold hover:underline" style="color:var(--ink)">LMO SERVICES</a></p>
+      <p>Développé par <a href="https://lmoportfolio.vercel.app" target="_blank" rel="noopener noreferrer" class="font-semibold hover:underline" style="color:var(--ink)">LMO DIGITAL GROUP</a></p>
     </div>
   </div>
 </footer>`;
